@@ -1,0 +1,45 @@
+.card {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.legend {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.statusRow {
+  display: flex;
+  gap: 0.35rem;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.statusDot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--status-color, #9ca3af);
+}
+
+.statusIdle {
+  --status-color: #9ca3af;
+}
+
+.statusSaving {
+  --status-color: #f59e0b;
+}
+
+.statusSuccess {
+  --status-color: #10b981;
+}
+
+.noteCard {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  font-size: 0.95rem;
+  color: #111827;
+  background: #fafafa;
+}

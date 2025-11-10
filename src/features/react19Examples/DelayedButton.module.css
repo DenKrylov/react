@@ -1,0 +1,41 @@
+.wrapper {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.helper {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.statusRow {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--dot-color, #d1d5db);
+}
+
+.statusIdle {
+  --dot-color: #d1d5db;
+}
+
+.statusWaiting {
+  --dot-color: #f59e0b;
+}
+
+.statusCompleted {
+  --dot-color: #10b981;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
