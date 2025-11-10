@@ -1,0 +1,38 @@
+.section {
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+  border: 1px solid #e4e6ec;
+  background: #fff;
+  color: #0f172a;
+}
+
+.header {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.description {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+.content {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 1.25rem;
+  }
+}
